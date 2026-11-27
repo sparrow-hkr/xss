@@ -1,6 +1,6 @@
 # https://x.com/Zerodaylabowner [27 Nov 2026]
 
-## XSS WAF BYPASS Payloads
+## XSS WAF BYPASS Payloads - 1
 Blocked:
 
 ```
